@@ -1,0 +1,47 @@
+{
+  "model": "logistic_regression",
+  "cv": {
+    "logistic_regression": {
+      "roc_auc": 0.8455,
+      "pr_auc": 0.6583
+    },
+    "random_forest": {
+      "roc_auc": 0.8439,
+      "pr_auc": 0.6539
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8445,
+      "pr_auc": 0.6537
+    }
+  },
+  "test_roc_auc": 0.8421,
+  "test_pr_auc": 0.6349,
+  "threshold": 0.17,
+  "assumptions": {
+    "offer_cost": 50,
+    "save_rate": 0.4,
+    "months_of_value": 12
+  },
+  "test_profit": {
+    "contact nobody": {
+      "profit": 0,
+      "contacted": 0,
+      "churners_caught": 0.0
+    },
+    "contact everybody": {
+      "profit": 60182,
+      "contacted": 1409,
+      "churners_caught": 1.0
+    },
+    "model @ 0.50": {
+      "profit": 63118,
+      "contacted": 319,
+      "churners_caught": 0.559
+    },
+    "model @ 0.17": {
+      "profit": 80555,
+      "contacted": 749,
+      "churners_caught": 0.898
+    }
+  }
+}
